@@ -1,0 +1,2 @@
+hello notepad
+it is working well
