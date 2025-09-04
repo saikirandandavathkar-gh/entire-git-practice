@@ -1,1 +1,2 @@
 hello I am website
+I am connected to app

@@ -1,1 +1,2 @@
 hello I am mobile
+I am connected to app
